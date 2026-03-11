@@ -15,4 +15,5 @@ await page.locator('#colors').selectOption({ index: 2 });
 
 await page.waitForTimeout(7000);
 
+
 });
