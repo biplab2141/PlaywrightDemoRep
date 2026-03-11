@@ -19,6 +19,7 @@ test('Windows handling test', async () =>{
     await expect(page2).toHaveTitle("Google");
 
    // await browser.close();
+   
 
 
 });
